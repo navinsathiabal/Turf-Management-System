@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "87062094010",
+    "project_id": "spielzo",
+    "storage_bucket": "spielzo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87062094010:android:0a8e5e973bdfa2fb122283",
+        "android_client_info": {
+          "package_name": "com.example.spielzone"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "87062094010-bgbttm0i170i75to733jg8c6iqgiqc56.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb-g7_lqc8PpckKs_9H2K6haPQeYfTLFw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "87062094010-bgbttm0i170i75to733jg8c6iqgiqc56.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
